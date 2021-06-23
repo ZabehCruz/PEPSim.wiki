@@ -16,4 +16,10 @@ Em fevereiro/2021, junto com a Dra Neusa Andrade comunicamos o resultado do test
 "A plataforma está bem estável no ambiente de testes e poderemos usar no ambiente de produção." 
 A reunião de avaliação do teste aconteceu em 19/02/2021.
 Neste meio tempo, comecei a criar os casos clínicos no site de teste. Em 10/03, houve uma reunião com o STI-UFF sobre Levantamento de Requisitos - OpenEMR.
+A inserção de casos clínicos por mim continuou no prontuário-teste. 
+Em 06/04, o STI-UFF realizou uma reunião da qual eu não pude participar porque no mesmo horário estava apresentando um seminário no HL& Brasil.Ao comunicar à equipe o meu impedimento, enviei a seguinte mensagem:
+"...mas como temos pressa no PEPSim, julgo que a reunião será mais importante. Neste sentido, compartilho um site interessante que usa o OpenEMR sem dar-lhe o devido crédito (no meu entendimento). Neste site há um demo onde você acessa com o perfil de administrador(a). Vale a pena dar uma olhada:
+https://openmrs.org/demo/ Bom trabalho!"
+Infelizmente, desconsiderando a minha ausência e o meu papel no projeto, a equipe do STI julgou que já  havia entregue tudo o que era necessário quanto à plataforma e deu por encerrado o trabalho. Ao menos a meu juízo.
+
 Uma nova reunião a pedido do STI-UFF foi realizada em 04/05/2021 para "tratar da continuidade do projeto do Sistema Open-EMR, tirar todas as dúvidas, avaliar as condições atuais e a inserção da plataforma no Portfólio de Serviços STI-UFF."
