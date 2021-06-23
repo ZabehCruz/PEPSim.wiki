@@ -1,0 +1,3 @@
+PEPSim, criado em abril/2020, é uma plataforma de ensino-aprendizagem-avaliação experiencial para desenvolver habilidades de documentação no prontuário eletrônico da pessoa (PEP), bem como de raciocínio clínico, por meio da utilização segura e eficaz de diversos e autênticos casos de pacientes.
+Tem como finalidade a aprendizagem interprofissional baseada em caso, incluindo documentação no PEP, a qualquer hora e lugar.
+URL: [http://pepsim.uff.br/]
