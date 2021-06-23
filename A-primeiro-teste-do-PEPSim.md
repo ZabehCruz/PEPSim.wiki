@@ -26,5 +26,14 @@ Além disso, no uso do prontuário os problemas surgiam, sendo necessário abrir
 http://prontuario-teste.uff.br/interface/main/tabs/main.php?token_main=UNhVvYdsbXsmdM0DPGnBjDBHuScdAfl45Yh20kS0"
 Pior foi a resposta à solicitação:
 "Segundo informações recebidas, a STI atualmente não fornece suporte a este sistema. É necessário entrar em contato com a professora Neusa."
-
+Diante do exposto, expus diretamente à equipe os problemas:
+"Faltam 10 dias para nossa oficina sobre prontuário eletrônico. E esta mensagem é para saber exatamente quando os(as) estudantes podem fazer seu cadastro.
+Isto porque:
+1- o site que apresenta o prontuário, está pronto: http://pepsim.uff.br/
+2- dentro do OpenEMR teste já constam mais de 30 pacientes (1 para cada estudante) e o paciente de demonstração: Maurício de Nassau - está com seus dados preenchidos
+3- A metodologia da oficina está toda pronta e ela começa a ser executada ANTES do dia 24/04...
+Lembro que este é um projeto de uma vida, então nem tudo estará pronto agora. Mas, precisamos do mínimo para começarmos. Isto posto, ainda que eu saiba que o grupo tem um cronograma de trabalho, pergunto, quando, antes do dia 24, poderei começar a usar o PEPSim?"
+A resposta foi essa:
+"...esse fluxo ainda não está com a Central de Atendimento, peço que até informarmos que esse tipo de tratativa, com relação a Infraestrutura, está em nosso Catálogo, envie os e-mails com as questões técnicas diretamente ao "colega" e com cópia para meu e-mail e do "outro colega". O "colega" irá analisar, e caso seja identificada a falha na infraestrutura iremos corrigir. Caso seja do sistema, com relação a usabilidade, realmente não temos o conhecimento necessário para tratar e terá que ser visto com a Professora Neusa, que possui esse conhecimento."
+Em mensagem ao Superintendente, lembrei que a Prof. Neusa trabalhava conosco "pro bono", por amizade e finalizei solicitando uma reunião conjunta da equipe com o Superintendente para retomar os propósitos do projeto. O Superintendente acolheu o meu pedido, realizamos a reunião e projeto tornou a avançar.  
 Uma nova reunião a pedido do STI-UFF foi realizada em 04/05/2021 para "tratar da continuidade do projeto do Sistema Open-EMR, tirar todas as dúvidas, avaliar as condições atuais e a inserção da plataforma no Portfólio de Serviços STI-UFF."
