@@ -1,4 +1,4 @@
-Em janeiro/2021, iniciei a divulgação de um treinamento sobre PEP que, na verdade, era também meu primeiro contato com o OpenEMR e suas (dis) funcionalidades. Para ajudar nesta experiência compartilhada contei com a expertise e o apoio da Profa. Dra. Neusa Andrade.
+Em janeiro/2021, visando o teste do site, iniciei a divulgação de um treinamento sobre PEP que, na verdade, era também meu primeiro contato com o OpenEMR e suas (dis) funcionalidades. Para ajudar nesta experiência compartilhada contei com a expertise e o apoio da Profa. Dra. Neusa Andrade.
 Segue a divulgação veiculada:
 
 ### Treinamento OpenEMR: prontuário eletrônico no ensino clínico
@@ -11,3 +11,6 @@ O workshop terá como foco  a plataforma na UFF do OpenEMR para o processo ensin
 Profa. Dra. Neusa Andrade - expertise em E-Saúde e PEP (Prontuário eletrônico do[a] Paciente), Socidade Brasileira de Informática em Saúde (SBIS)
 Sala virtual  https://conferenciaweb.rnp.br/conference/rooms/enfermeira-em-saude-digital/invite 
 Acesso apenas às pessoas inscritas previamente.
+
+Em fevereiro/2021, junto com a Dra Neusa Andrade comunicamos o resultado do teste ao STI-UFF e solicitamos nova reunião com a seguinte mensagem:
+"A plataforma está bem estável no ambiente de testes e poderemos usar no ambiente de produção." 
