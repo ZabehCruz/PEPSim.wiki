@@ -1,4 +1,5 @@
 ## Prontuário Eletrônico da Pessoa Simulado: uma experiência sobre integração em um curso da área da saúde
+_Projeto submetido ao Curso de Especialização em Informática na Saúde - EaD - Universidade Federal do Rio Grande do Norte (UFRN)_
 
 ### Problema da pesquisa:
 Várias pesquisas      apontam que a principal barreira para o uso do prontuário eletrônico da pessoa (PEP) é a falta de treinamento ou de capacitação dos profissionais de saúde que interagem com o prontuário.
