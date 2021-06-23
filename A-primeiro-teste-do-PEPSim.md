@@ -21,5 +21,10 @@ Em 06/04, o STI-UFF realizou uma reunião da qual eu não pude participar porque
 "...mas como temos pressa no PEPSim, julgo que a reunião será mais importante. Neste sentido, compartilho um site interessante que usa o OpenEMR sem dar-lhe o devido crédito (no meu entendimento). Neste site há um demo onde você acessa com o perfil de administrador(a). Vale a pena dar uma olhada:
 https://openmrs.org/demo/ Bom trabalho!"
 Infelizmente, desconsiderando a minha ausência e o meu papel no projeto, a equipe do STI julgou que já  havia entregue tudo o que era necessário quanto à plataforma e deu por encerrado o trabalho. Ao menos a meu juízo.
+Além disso, no uso do prontuário os problemas surgiam, sendo necessário abrir um chamado de conserto como este, em 14/04:
+"Os dados incluídos não estão sendo salvos
+http://prontuario-teste.uff.br/interface/main/tabs/main.php?token_main=UNhVvYdsbXsmdM0DPGnBjDBHuScdAfl45Yh20kS0"
+Pior foi a resposta à solicitação:
+"Segundo informações recebidas, a STI atualmente não fornece suporte a este sistema. É necessário entrar em contato com a professora Neusa."
 
 Uma nova reunião a pedido do STI-UFF foi realizada em 04/05/2021 para "tratar da continuidade do projeto do Sistema Open-EMR, tirar todas as dúvidas, avaliar as condições atuais e a inserção da plataforma no Portfólio de Serviços STI-UFF."
