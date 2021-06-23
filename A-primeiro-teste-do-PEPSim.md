@@ -15,5 +15,5 @@ Acesso apenas às pessoas inscritas previamente.
 Em fevereiro/2021, junto com a Dra Neusa Andrade comunicamos o resultado do teste ao STI-UFF e solicitamos nova reunião com a seguinte mensagem:
 "A plataforma está bem estável no ambiente de testes e poderemos usar no ambiente de produção." 
 A reunião de avaliação do teste aconteceu em 19/02/2021.
-Neste meio tempo, comecei a criar os casos clínicos no site de teste.
+Neste meio tempo, comecei a criar os casos clínicos no site de teste. Em 10/03, houve uma reunião com o STI-UFF sobre Levantamento de Requisitos - OpenEMR.
 Uma nova reunião a pedido do STI-UFF foi realizada em 04/05/2021 para "tratar da continuidade do projeto do Sistema Open-EMR, tirar todas as dúvidas, avaliar as condições atuais e a inserção da plataforma no Portfólio de Serviços STI-UFF."
