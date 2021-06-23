@@ -14,3 +14,4 @@ Acesso apenas às pessoas inscritas previamente.
 
 Em fevereiro/2021, junto com a Dra Neusa Andrade comunicamos o resultado do teste ao STI-UFF e solicitamos nova reunião com a seguinte mensagem:
 "A plataforma está bem estável no ambiente de testes e poderemos usar no ambiente de produção." 
+A reunião de avaliação do teste aconteceu em 19/02/2021.
