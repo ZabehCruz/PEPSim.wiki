@@ -1,4 +1,4 @@
-No que se refere à inclusão da CIPE no prontuário eletrônico do(a) paciente (PEP), localizamos uma tese:
+No que se refere à inclusão da Classificação Internacional da Prática de Enfermagem - CIPE no prontuário eletrônico do(a) paciente (PEP), localizamos uma tese:
 Gaete, Rodrigo André Cuevas. Informatização do processo de enfermagem na Atenção Primária à Saúde [tese]. Ribeirão Preto: , Escola de Enfermagem de Ribeirão Preto; 2020 [citado 2021-06-23]. doi:10.11606/T.22.2020.tde-06072020-142744. [https://www.teses.usp.br/teses/disponiveis/22/22133/tde-06072020-142744/pt-br.php]
 Em junho/2021, fiz contato com o autor, Dr. Rodrigo Gaete, e manifestei o interesse em discutir com a equipe do PEPSim como foi feita a customização do PEC (Prontuário Eletrônico do Cidadão - SUS) para incluir a informatização do processo de enfermagem e a terminologia CIPE.
 Prontamente ele não só respondeu como introduziu na conversação a Profa. Dra. Márcia Cubas que é uma das autoras, em conjunto com a Profa. Dra. Telma Garcia e Profa. Dra. Miriam Nóbrega das tabelas de DE/IE da CIPE e do SI-ABEn (Sistema de Informação/Associação Brasileira de Enfermagem).
