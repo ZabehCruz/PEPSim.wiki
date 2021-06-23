@@ -21,3 +21,4 @@ A reunião ocorreu, as explicações foram dadas e a equipe do STI-UFF ficou de 
 Até o dia 11/01/2021, esta resposta ainda não havia sido dada. Então foi enviada nova mensagem solicitando uma reunião sobre o site com o OpenEMR. A urgência se devia inclusive em razão de uma capacitação sobre prontuário eletrônico que estava prevista para acontecer em uma Oficina aberta a docentes da EEAAC/UFF.
 Em 18/01, o STI-UFF informa o seguinte:
 "Conforme definido pela empresa informamos que o sistema (homologação para testes) será entregue dia 22/01/21, sexta-feira."
+E assim foi feito em [http://prontuario-teste.uff.br/]! 
