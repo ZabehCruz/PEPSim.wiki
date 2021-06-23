@@ -16,6 +16,8 @@ Em 11 de dezembro, o STI-UFF respondeu agendando uma reunião para melhor entend
 "A demanda foi discutida na reunião semanal de Governança de TI e foi criada no sistema de demandas da STI com o número 108110. Para maiores esclarecimentos da Governança da STI, sugerimos uma reunião para a próxima quarta-feira, dia 16/12/2020 às 9hs, para a qual aguardamos a confirmação do solicitante através do email: governanca.sti@id.uff.br."
 
 Para esta reunião, solicitei a extensão do convite para o Prof. Dr. Rodrigo Hipólito (coordenador do Laboratório de Simulação da EEAAC) e da Profa. Dra. Neusa Andrade (SBIS).
+A reunião ocorreu, as explicações foram dadas e a equipe do STI-UFF ficou de levar a demanda para a reunião de Governança para só então dar uma resposta.
 
-
-
+Até o dia 11/01/2021, esta resposta ainda não havia sido dada. Então foi enviada nova mensagem solicitando uma reunião sobre o site com o OpenEMR. A urgência se devia inclusive em razão de uma capacitação sobre prontuário eletrônico que estava prevista para acontecer em uma Oficina aberta a docentes da EEAAC/UFF.
+Em 18/01, o STI-UFF informa o seguinte:
+"Conforme definido pela empresa informamos que o sistema (homologação para testes) será entregue dia 22/01/21, sexta-feira."
