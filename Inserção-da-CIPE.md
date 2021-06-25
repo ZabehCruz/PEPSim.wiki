@@ -2,6 +2,13 @@ No que se refere à inclusão da Classificação Internacional da Prática de En
 Gaete, Rodrigo André Cuevas. Informatização do processo de enfermagem na Atenção Primária à Saúde [tese]. Ribeirão Preto: , Escola de Enfermagem de Ribeirão Preto; 2020 [citado 2021-06-23]. doi:10.11606/T.22.2020.tde-06072020-142744. [https://www.teses.usp.br/teses/disponiveis/22/22133/tde-06072020-142744/pt-br.php]
 Em junho/2021, fiz contato com o autor, Dr. Rodrigo Gaete, e manifestei o interesse em discutir com a equipe do PEPSim como foi feita a customização do PEC (Prontuário Eletrônico do Cidadão - SUS) para incluir a informatização do processo de enfermagem e a terminologia CIPE.
 Prontamente ele não só respondeu como introduziu na conversação a Profa. Dra. Márcia Cubas que é uma das autoras, em conjunto com a Profa. Dra. Telma Garcia e Profa. Dra. Miriam Nóbrega das tabelas de DE/IE da CIPE e do SI-ABEn (Sistema de Informação/Associação Brasileira de Enfermagem).
+Paralelamente, por meio das informações obtidas no site do International Council of Nursing (ICN) sobre a International Classification of Nursing Practice (ICNP)[*](https://www.icn.ch/what-we-do/projects/ehealth-icnptm), solicitei o envio dos arquivos CSV/Web Ontology Language (OWL) para fins educacionais.
+Em junho (24), recebi os arquivos com a seguinte mensagem:
+"Thank you for your interest in ICNPTM
+I confirm that I received your email accepting the terms and conditions to use ICNP for non-commercial internal or non-profit. 
+Please find attached the Brazilian Portuguese version of ICNP in csv format. Also, please find the ICNP 2019 in OWL version as a zip file. You need to download appropriate OWL ontology editing software in order to view the ICNP ontology e.g. Protege, available at: https://protege.stanford.edu/
+I remain at your disposal if you need further information. Please keep us posted about your work with the students and how they are integrating ICNP in their studies."
 Em junho (25)/2021, aconteceu a reunião com Dra. Marcia Cubas, o diretor da EEAAC/UF, Prof. Dr. Enéas e eu.
 ![reunião com a Dra. Márcia Cubas - ABEn - SI-ABEn](https://scontent.fsdu9-1.fna.fbcdn.net/v/t1.6435-9/197898384_10223854176398856_3254847148430441614_n.jpg?_nc_cat=102&ccb=1-3&_nc_sid=825194&_nc_ohc=LtrxNAwNSQsAX8S2sTU&_nc_ht=scontent.fsdu9-1.fna&oh=cc830bf9b687132327bcbfaf0e54497d&oe=60DAC566)
 Nesta reunião, deliberou-se que a EEAAC/UFF irá formalizar junto à ABEn o pedido de uso da base de dados composta pelo SI-ABEn e, oportunamente, indicará o(a) docente que colaborará com a ABEn nas pesquisas de desenvolvimento da CIPE.
+Isto posto, agora é trabalhar para a inclusão das terminologias efetivamente no PEPSim.
